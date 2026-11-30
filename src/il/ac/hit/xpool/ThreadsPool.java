@@ -20,7 +20,7 @@ public class ThreadsPool {
      * Priority queue of pending tasks. Ordered so that the task with
      * the highest priority value is the head of the queue.
      */
-    private final PriorityQueue<Task> pendingTasks;
+    public final PriorityQueue<Task> pendingTasks;
 
     /**
      * Lock object guarding access to {@link #pendingTasks} and

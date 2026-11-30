@@ -5,9 +5,9 @@ import il.ac.hit.xpool.ThreadsPool;
 
 public class XpoolDemo {
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws InterruptedException {
 
-        ThreadsPool pool = new ThreadsPool(4);
+        ThreadsPool pool = new ThreadsPool(3);
 
         Task a = new SimpleTask(2, "Hello");
         Task b = new SimpleTask(7, "Good Morning");
@@ -15,7 +15,10 @@ public class XpoolDemo {
         Task d = new SimpleTask(12, "Good Evening");
 
         pool.submit(a);
+
         pool.submit(b);
+        
+        Thread.sleep(1000);
         pool.submit(c);
         pool.submit(d);
 
